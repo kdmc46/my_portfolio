@@ -1,0 +1,72 @@
+@font-face {
+    font-family: myFont;
+    src: url(fonts/CloisterBlack.ttf);
+}
+
+@font-face {
+    font-family: myFont2;
+    src: url(fonts/Roboto-Bold.ttf);
+}
+
+body {
+    background-image: url(images/bg.home.jpg);
+    background-size: 100%;
+}
+
+header {
+    padding: 10px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.leftside {
+    font-size: 30px;
+    padding-left: 20px;
+
+}
+
+.rightside {
+    display: flex;
+    padding-right: 20px;
+}
+
+.fbicon,
+.contactsicon {
+
+    font-size: 25px;
+    color: white;
+    margin: auto;
+    padding-left: 15px;
+    padding-right: 15px;
+}
+
+.contactsicon {
+    color: rgb(255, 2, 69);
+}
+
+.home,
+.skills {
+    color: white;
+    padding: 0 10px;
+    font-size: 20px;
+    letter-spacing: 0px;
+    font-family: myFont2;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+
+
+.contacts {
+    font-family: myFont2;
+    color: white;
+    padding: 250px;
+    font-size: 100px;
+    display: grid;
+    place-items: center;
+}
+
+.home:hover,
+.skills:hover, .fbicon:hover, .EMAIL:hover, .NUMBER:hover {
+    color: rgb(255, 2, 69);
+}

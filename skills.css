@@ -1,0 +1,100 @@
+@font-face {
+    font-family: myFont;
+    src: url(fonts/CloisterBlack.ttf);
+}
+
+@font-face {
+    font-family: myFont2;
+    src: url(fonts/Roboto-Bold.ttf);
+}
+
+body {
+    background-image: url(images/bg.home.jpg);
+    background-repeat: no-repeat;
+    background-size: 100%;
+}
+
+header {
+    padding: 10px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.leftside {
+    font-size: 30px;
+    padding-left: 20px;
+}
+
+.home,
+.skills {
+    color: white;
+    padding: 0 10px;
+    font-size: 20px;
+    letter-spacing: 0px;
+    font-family: myFont2;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.skills {
+    color: rgb(255, 2, 69);
+}
+
+
+.rightside {
+    display: flex;
+    padding-right: 20px;
+}
+
+.fbicon,
+.contactsicon {
+
+    font-size: 25px;
+    color: white;
+    margin: auto;
+    padding-left: 15px;
+    padding-right: 15px;
+}
+
+
+.startup {
+    background-color: wheat;
+    padding: px;
+    height: 0px;
+}
+
+h1 {
+    text-align: center;
+    color: white;
+    font-size: 100px;
+}
+
+.files {
+    padding: 50px;
+    text-align: center;
+}
+
+button {
+    color: rgb(255, 2, 69);
+    font-size: 30px;
+    padding: 25px;
+    display: inline-flex;
+    justify-content: space-between;
+    cursor: pointer;
+    border-radius: 12px;
+    border-color: rgb(255, 2, 69);
+    background-color: transparent;
+    height: 90px;
+}
+
+button:hover {
+    color: white;
+    background-color: rgb(255, 2, 69);;
+
+}
+
+.home:hover,
+.fbicon:hover,
+.contactsicon:hover {
+    color: rgb(255, 2, 69);
+}
